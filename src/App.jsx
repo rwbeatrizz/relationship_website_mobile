@@ -5,7 +5,7 @@ import {Closing, Letter,Passcode,Question,Recap,Timer,Message,Music,Picture} fro
 import './index.css'
 function App() {
   return (
-    <Router basename="/presente">
+    <Router basename="/relationship_website_mobile">
       <Routes>
         <Route path="/" element={<Passcode />} />
         <Route path="/question" element={<Question />} />
